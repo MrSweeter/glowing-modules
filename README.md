@@ -12,6 +12,10 @@ across `odoo/odoo` (Community), `odoo/enterprise`, `odoo/design-themes` and `odo
 Built for developers, functional consultants and upgrade teams who need to answer "what changed between
 version X and Y, and in which repository?".
 
+## Demo
+
+[![Glowing Modules demo](https://img.youtube.com/vi/Jg_i6tENXUs/maxresdefault.jpg)](https://youtu.be/Jg_i6tENXUs)
+
 ## Features
 
 - **Compare any two versions** (all major, `saas-*` and `master` versions). The default is the latest major
