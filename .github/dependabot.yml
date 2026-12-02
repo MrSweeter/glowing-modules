@@ -2,6 +2,7 @@ version: 2
 updates:
     - package-ecosystem: npm
       directory: /
+      open-pull-requests-limit: 0 # disabled: keep the config, open no PRs
       schedule:
           interval: weekly
       cooldown:
@@ -16,6 +17,7 @@ updates:
 
     - package-ecosystem: github-actions
       directory: /
+      open-pull-requests-limit: 0 # disabled: keep the config, open no PRs
       schedule:
           interval: monthly
       cooldown:
